@@ -4,6 +4,10 @@ A quick-scaffolding tool for developers who make **CSS-only craft/art** — drop
 box, start styling it instantly, attach JS when you need behavior, without
 writing boilerplate. Local-first, no accounts, no backend.
 
+<img width="200" height="200" alt="logo-light" src="https://github.com/user-attachments/assets/44cd83a7-245a-4535-8c1b-bf7326bf0da8" />
+<img width="2243" height="1351" alt="Screenshot 2026-12-01 at 5 28 42 PM" src="https://github.com/user-attachments/assets/df6268f9-232f-409d-974c-edaaa034abd4" />
+
+
 ## Stack
 
 - **React 19 + TypeScript + Vite 8** — plain static SPA (deploys to Vercel, no Next.js)
